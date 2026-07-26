@@ -1,0 +1,5 @@
+cluster,price,minimum_nights,number_of_reviews,reviews_per_month,calculated_host_listings_count,availability_365,latitude,longitude,Listing Count,Profile Description
+0,181.12,14.31,11.07,0.56,6.27,268.31,40.73,-73.95,10872,"higher-priced, low-review, high-availability, small-host"
+1,121.1,2.25,82.17,3.51,2.18,164.82,40.73,-73.94,9262,"lower-priced, high-review, high-availability, small-host"
+2,133.59,3.38,8.02,0.48,1.47,27.16,40.73,-73.96,27595,"lower-priced, low-review, limited-availability, small-host"
+3,228.42,25.36,1.83,0.41,163.94,277.19,40.74,-73.98,1155,"higher-priced, low-review, high-availability, multi-listing-host"
